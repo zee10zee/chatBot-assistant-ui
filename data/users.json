@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Alex Morgan",
+    "email": "alex.morgan@example.test",
+    "phone": "555-0101"
+  },
+  {
+    "name": "Jamie Chen",
+    "email": "jamie.chen@example.test",
+    "phone": "555-0102"
+  },
+  {
+    "name": "Sam Rivera",
+    "email": "sam.rivera@example.test",
+    "phone": "555-0103"
+  },
+  {
+    "name": "abed khan noori",
+    "email": "abed.khan.noori@example.com",
+    "phone": "555-123-4567"
+  }
+]
